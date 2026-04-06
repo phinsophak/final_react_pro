@@ -1,0 +1,270 @@
+{
+    
+    "Computers":[
+        {
+            "id": 1,
+            "name": "ROG Zephyrus G14",
+            "brand": "ROG",
+            "price": 1599.99,
+            "image": "https://dlcdnwebimgs.asus.com/gain/98AA0AFE-420A-4EE7-AAE2-6E813FA6A7CE/w1000/h732"
+        },
+        {
+            "id": 2,
+            "name": "TUF Gaming F15",
+            "brand": "TUF",
+            "price": 899.00,
+            "image": "https://cdn.influenster.com/media/product/image/product/image/5B0mbnx.jpeg"
+        },
+        {
+            "id": 3,
+            "name": "Stealth 16 AI Studio",
+            "brand": "MSI",
+            "price": 1849.99,
+            "image": "https://www.dslr-zone.com/wp-content/uploads/2025/01/MSI-Stealth-16-AI-Studio-A1VGG-036US-2.webp"
+        },
+        {
+            "id": 4,
+            "name": "MacBook Air 13-inch M3",
+            "brand": "MacBook",
+            "price": 1099.00,
+            "image": "https://ipowerresale.com/cdn/shop/files/media_8b88ba81-563c-428a-a08a-f576e119971d.png?v=1766098369"
+        },
+        {
+            "id": 5,
+            "name": "Legion Slim 7i",
+            "brand": "Lenovo",
+            "price": 1350.00,
+            "image": "https://i5.walmartimages.com/seo/Lenovo-Legion-Slim-7i-16-Gaming-Laptop-WQXGA-Intel-Core-i9-13900H-with-16GB-Memory-NVIDIA-GeForce-RTX-4070-1TB-SSD-Storm-Grey_fa106bd5-e49a-4ad7-9cbc-8677cf201a72.dd7592da581afc48f611553645e18950.jpeg"
+        },
+        {
+            "id": 6,
+            "name": "Alienware x14 R2",
+            "brand": "Alienware",
+            "price": 1799.99,
+            "image": "https://shwetacomputers.com/cdn/shop/files/71I095_XKIL._SX679.jpg?v=1740757646"
+        },
+        {
+            "id": 7,
+            "name": "ROG Strix SCAR 18",
+            "brand": "ROG",
+            "price": 3499.00,
+            "image": "https://dlcdnwebimgs.asus.com/gain/2BF5F03B-E120-4523-BBFF-AA8939E19B64"
+        },
+        {
+            "id": 8,
+            "name": "TUF Gaming A16 Advantage",
+            "brand": "TUF",
+            "price": 1049.99,
+            "image": "https://www.ryans.com/storage/products/main/asus-tuf-gaming-a16-advantage-edition-fa617ns-amd-11699866313.webp"
+        },
+        {
+            "id": 9,
+            "name": "Pulse 15 B13V",
+            "brand": "MSI",
+            "price": 1199.00,
+            "image": "https://nhatminhlaptop.com/upload/products/2023-12-03-16-40-59/msipulse15b13v7-1.jpg"
+        },
+        {
+            "id": 10,
+            "name": "MacBook Pro 16-inch M3 Max",
+            "brand": "MacBook",
+            "price": 3499.00,
+            "image": "https://macfinder.co.uk/wp-content/uploads/2023/12/img-MacBook-Pro-Retina-16-Inch-24323-scaled-1250x1250.jpg"
+        },
+        {
+            "id": 11,
+            "name": "ThinkPad Z13 Gen 2",
+            "brand": "Lenovo",
+            "price": 1249.00,
+            "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2024/01/lenovo-thinkpad-z13-gen-2-16.jpg?w=1600&h=1600&fit=crop"
+        },
+        {
+            "id": 12,
+            "name": "Alienware m16 R2",
+            "brand": "Alienware",
+            "price": 1649.99,
+            "image": "https://m.media-amazon.com/images/I/61RzB+jzTtL._SS400_.jpg"
+        },
+        {
+            "id": 13,
+            "name": "ROG Flow Z13 Tablet",
+            "brand": "ROG",
+            "price": 1749.00,
+            "image": "https://img.pacifiko.com/PROD/resize/1/500x500/B0DT7MNLTD.jpg"
+        },
+        {
+            "id": 14,
+            "name": "TUF Gaming F17",
+            "brand": "TUF",
+            "price": 979.00,
+            "image": "https://m.media-amazon.com/images/I/91P7uBC9DML.jpg"
+        },
+        {
+            "id": 15,
+            "name": "Vector GP68 HX",
+            "brand": "MSI",
+            "price": 1999.99,
+            "image": "https://static.wixstatic.com/media/60ca64_e64fa718bd5949e7bf0e4fedc8bfa6f7~mv2.png/v1/fill/w_560,h_560,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/60ca64_e64fa718bd5949e7bf0e4fedc8bfa6f7~mv2.png"
+        },
+        {
+            "id": 16,
+            "name": "MacBook Pro 14-inch M3 Pro",
+            "brand": "MacBook",
+            "price": 1999.00,
+            "image": "https://macfinder.co.uk/wp-content/uploads/2024/01/img-MacBook-Pro-Retina-14-Inch-92084-scaled-1250x1250.jpg"
+        },
+        {
+            "id": 17,
+            "name": "Yoga Slim 9i",
+            "brand": "Lenovo",
+            "price": 1499.00,
+            "image": "https://mcsolution.com.bd/wp-content/uploads/2025/02/Lenovo-Yoga-Slim-9i-14-inch-Intel-Creativity-Powered-by-AI-PRICE-IN-BANGLADESH-MC-SOLUTION-BD-1.webp"
+        },
+        {
+            "id": 18,
+            "name": "Alienware Aurora R15",
+            "brand": "Alienware",
+            "price": 2199.00,
+            "image": "https://www.radiancecomputer.com/wp-content/uploads/2024/07/Alienware-Aurora-R13-1.png"
+        },
+        {
+            "id": 19,
+            "name": "ROG Zephyrus M16",
+            "brand": "ROG",
+            "price": 1899.99,
+            "image": "https://dlcdnwebimgs.asus.com/gain/1B8BFF75-43FC-4D5E-9B77-A8015A23B198"
+        },
+        {
+            "id": 20,
+            "name": "TUF Dash F15",
+            "brand": "TUF",
+            "price": 1150.00,
+            "image": "https://m.media-amazon.com/images/I/81Tx3MJBkSL.jpg"
+        },
+        {
+            "id": 21,
+            "name": "Titan GT77 HX",
+            "brand": "MSI",
+            "price": 4299.00,
+            "image": "https://static.wixstatic.com/media/60ca64_8bcad335a2644d76b295e498c97f0bef~mv2.png/v1/fill/w_560,h_560,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/60ca64_8bcad335a2644d76b295e498c97f0bef~mv2.png"
+        },
+        {
+            "id": 22,
+            "name": "MacBook Air 15-inch M3",
+            "brand": "MacBook",
+            "price": 1299.00,
+            "image": "https://m.media-amazon.com/images/I/71FsB1FaZ7L._SY500_.jpg"
+        },
+        {
+            "id": 23,
+            "name": "IdeaPad Gaming 3",
+            "brand": "Lenovo",
+            "price": 749.00,
+            "image": "https://nhatminhlaptop.com/upload/products/2023-10-16-14-51-32/lenovoideapad3gaming8-1.jpg"
+        },
+        {
+            "id": 24,
+            "name": "Alienware x16 R1",
+            "brand": "Alienware",
+            "price": 2399.99,
+            "image": "https://m.media-amazon.com/images/I/71WJ2jTqZgL.jpg"
+        },
+        {
+            "id": 25,
+            "name": "ROG Strix G17",
+            "brand": "ROG",
+            "price": 1449.00,
+            "image": "https://img.overclockers.co.uk/images/LT-2KL-AS/468620c069395a816e00ec617b1a07f6.jpg"
+        },
+        {
+            "id": 26,
+            "name": "TUF Gaming A15 (2024)",
+            "brand": "TUF",
+            "price": 1099.00,
+            "image": "https://realcomputer.in/image/magictoolbox_cache/feabb61ae2a71c1844359f7cbe8b5d82/7/1/716_product/original/509824196/1.jpg"
+        },
+        {
+            "id": 27,
+            "name": "Sword 17",
+            "brand": "MSI",
+            "price": 1299.00,
+            "image": "https://media.very.co.uk/i/very/WAY40_SQ1_0000000005_GREY_SLf?$pdp_300x400_x2$&fmt=jpg"
+        },
+        {
+            "id": 28,
+            "name": "MacBook Pro 14-inch (Base)",
+            "brand": "MacBook",
+            "price": 1599.00,
+            "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-size-unselect-202601-gallery-1_FMT_WHH?wid=690&hei=720&fmt=p-jpg&qlt=80&.v=aXlkdGF0T0RUUVdDckNLaUc0OEE0d2huNHI2YVc1MjYxWkRLa3k4U1gzZEI1Y3JzZHFoc1dvcDhIcU0rRUU4MDNiK2YvZ3hKSVFSU0NPdTBBY0xOZFZYdi9MNjNLQVJ0RkpxVm9lTEtxaHRENllPVDVUNkpnZlVGQ0xOTFk3SnlLeGJVMzlXQ0F5cVRERnEwRlQ1L3JB&traceId=1"
+        },
+        {
+            "id": 29,
+            "name": "Legion Tower 7i Gen 8",
+            "brand": "Lenovo",
+            "price": 2049.00,
+            "image": "https://ak1.ostkcdn.com/images/products/is/images/direct/5834e247f353a6e44913dafb10359e230f5da585/Lenovo-Legion-Tower-7i-Gen-8-Desktop%2C-NVIDIA%C2%AE-GeForce-RTX%E2%84%A2-4080-SUPER%E2%84%A2-16GB-GDDR6X%2C-32GB%2C-1TB-SSD%2C-For-Gaming.jpg?impolicy=medium"
+        },
+        {
+            "id": 30,
+            "name": "Alienware m18 R1",
+            "brand": "Alienware",
+            "price": 2799.99,
+            "image": "https://shwetacomputers.com/cdn/shop/files/71BxDqP7L5L._SX679.jpg?v=1740757681"
+        }
+    ],
+
+    "products": [
+    { "id": 1, "name": "iPhone 15 Pro Max", "category": "phone", "model": "iPhone", "price": 1050, "image": "https://i.guim.co.uk/img/media/18badfc0b64b09f917fd14bbe47d73fd92feeb27/189_335_5080_3048/master/5080.jpg?width=1200&height=900&quality=85&auto=format&fit=crop&s=54823073b0aa3c2253e99b6a33c722ff" },
+    { "id": 2, "name": "Samsung Galaxy S24 Ultra", "category": "phone", "model": "Samsung", "price": 980, "image": "https://media.extra.com/s/aurora/100355409_800/Samsung-Galaxy-S24-Ultra%2C-5G%2C-6-8-Inch%2C-256GB%2C-Titanium-Black?locale=en-GB,en-*,*" },
+    { "id": 3, "name": "MacBook Pro M3 14-inch", "category": "pc", "model": "Apple", "price": 1599, "image": "https://hw-egypt.com/wp-content/uploads/2024/05/MacBook-Pro-14-inch-M3-Chip-with-8-core-CPU-10-core-GPU-8GB-Unified-Memory-1TB-SSD-Storage.jpg" },
+    { "id": 4, "name": "ASUS ROG Zephyrus G14", "category": "pc", "model": "ASUS", "price": 1450, "image": "https://i.pcmag.com/imagery/reviews/06n6ndAJmuUvKYLGv1njcn0-1.fit_lim.size_1050x591.v1710540681.jpg" },
+    { "id": 5, "name": "Dell UltraSharp 27 4K", "category": "monitor", "model": "Dell", "price": 450, "image": "https://sm.pcmag.com/pcmag_uk/review/d/dell-ultra/dell-ultrasharp-27-4k-usb-c-monitor-u2720q_gpvf.jpg" },
+    { "id": 6, "name": "iPhone 13", "category": "phone", "model": "iPhone", "price": 550, "image": "https://media.istockphoto.com/id/1356372494/photo/newly-released-iphone-13-pro-mockup-set-with-back-and-front-angles.jpg?s=612x612&w=0&k=20&c=J8CFbAD3PDJzpzcnczS9IuzKf9qiLunsRKNNyz2Bnfs=" },
+    { "id": 7, "name": "MSI Katana 15", "category": "pc", "model": "MSI", "price": 899, "image": "https://laptopmedia.com/wp-content/uploads/2023/03/msikatana15b13vfeatured.jpg" },
+    { "id": 8, "name": "Samsung Odyssey G7", "category": "monitor", "model": "Samsung", "price": 580, "image": "https://computerarenakh.com/image/catalog/001-VINTHEAN/03-MONITOR/SAMSUNG/th-odyssey-g7-g70d-ls32dg702eexx.jpg" },
+    { "id": 9, "name": "Oppo Reno 11 Pro", "category": "phone", "model": "Oppo", "price": 499, "image": "https://i.gadgets360cdn.com/large/oppo_reno_11_whylab_weibo_1699854401151.jpg" },
+    { "id": 10, "name": "Acer Nitro 5", "category": "pc", "model": "Acer", "price": 750, "image": "https://helios-i.mashable.com/imagery/reviews/06j3Nktj2Z7mYY5Lr6gP85s/hero-image.fill.size_1248x702.v1699872431.jpg" },
+    { "id": 11, "name": "LG UltraGear 32 inch", "category": "monitor", "model": "LG", "price": 350, "image": "https://www.lg.com/ae/images/consumer-monitors/md07536000/D-01.jpg" },
+    { "id": 12, "name": "iPhone 12", "category": "phone", "model": "iPhone", "price": 420, "image": "iphone_12.jpg" },
+    { "id": 13, "name": "HP Victus 16", "category": "pc", "model": "HP", "price": 820, "image": "hp_victus.jpg" },
+    { "id": 14, "name": "Xiaomi 14 Ultra", "category": "phone", "model": "Xiaomi", "price": 950, "image": "xiaomi_14u.jpg" },
+    { "id": 15, "name": "Lenovo Legion Slim 5", "category": "pc", "model": "Lenovo", "price": 1100, "image": "legion_slim5.jpg" },
+    { "id": 16, "name": "ASUS TUF Gaming VG249Q", "category": "monitor", "model": "ASUS", "price": 195, "image": "asus_tuf_mon.jpg" },
+    { "id": 17, "name": "iPhone 14 Pro", "category": "phone", "model": "iPhone", "price": 850, "image": "iphone_14p.jpg" },
+    { "id": 18, "name": "Mac Mini M2", "category": "pc", "model": "Apple", "price": 599, "image": "mac_mini.jpg" },
+    { "id": 19, "name": "MSI Modern 14", "category": "pc", "model": "MSI", "price": 550, "image": "msi_modern.jpg" },
+    { "id": 20, "name": "ViewSonic Omni 27", "category": "monitor", "model": "ViewSonic", "price": 240, "image": "viewsonic_omni.jpg" },
+    { "id": 21, "name": "Realme GT5", "category": "phone", "model": "Realme", "price": 430, "image": "realme_gt5.jpg" },
+    { "id": 22, "name": "Vivo V30 Pro", "category": "phone", "model": "Vivo", "price": 480, "image": "vivo_v30.jpg" },
+    { "id": 23, "name": "Microsoft Surface Laptop 5", "category": "pc", "model": "Microsoft", "price": 999, "image": "surface_5.jpg" },
+    { "id": 24, "name": "Gigabyte G5", "category": "pc", "model": "Gigabyte", "price": 780, "image": "gigabyte_g5.jpg" },
+    { "id": 25, "name": "BenQ Mobiuz EX2510S", "category": "monitor", "model": "BenQ", "price": 210, "image": "benq_mobiuz.jpg" },
+    { "id": 26, "name": "iPhone 15 Plus", "category": "phone", "model": "iPhone", "price": 890, "image": "iphone_15plus.jpg" },
+    { "id": 27, "name": "Google Pixel 8 Pro", "category": "phone", "model": "Google", "price": 850, "image": "pixel_8p.jpg" },
+    { "id": 28, "name": "Razer Blade 15", "category": "pc", "model": "Razer", "price": 2200, "image": "razer_15.jpg" },
+    { "id": 29, "name": "MSI G27C4 Gaming", "category": "monitor", "model": "MSI", "price": 185, "image": "msi_g27.jpg" },
+    { "id": 30, "name": "Huawei P60 Pro", "category": "phone", "model": "Huawei", "price": 799, "image": "huawei_p60.jpg" },
+    { "id": 31, "name": "Samsung Galaxy A55", "category": "phone", "model": "Samsung", "price": 390, "image": "samsung_a55.jpg" },
+    { "id": 32, "name": "Dell Latitude 5440", "category": "pc", "model": "Dell", "price": 950, "image": "dell_lat.jpg" },
+    { "id": 33, "name": "Lenovo IdeaPad 3", "category": "pc", "model": "Lenovo", "price": 450, "image": "ideapad_3.jpg" },
+    { "id": 34, "name": "Xiaomi Monitor A24i", "category": "monitor", "model": "Xiaomi", "price": 99, "image": "xiaomi_mon.jpg" },
+    { "id": 35, "name": "Infinix Note 40 Pro", "category": "phone", "model": "Infinix", "price": 260, "image": "infinix_note.jpg" },
+    { "id": 36, "name": "Asus Zenbook 14", "category": "pc", "model": "ASUS", "price": 1050, "image": "zenbook_14.jpg" },
+    { "id": 37, "name": "AOC C27G2 Curved", "category": "monitor", "model": "AOC", "price": 175, "image": "aoc_c27.jpg" },
+    { "id": 38, "name": "Nothing Phone (2)", "category": "phone", "model": "Nothing", "price": 599, "image": "nothing_2.jpg" },
+    { "id": 39, "name": "MacBook Air M2", "category": "pc", "model": "Apple", "price": 999, "image": "macbook_air.jpg" },
+    { "id": 40, "name": "HP Pavilion 15", "category": "pc", "model": "HP", "price": 620, "image": "pavilion_15.jpg" },
+    { "id": 41, "name": "Samsung Smart Monitor M8", "category": "monitor", "model": "Samsung", "price": 650, "image": "samsung_m8.jpg" },
+    { "id": 42, "name": "Tecno Camon 30 Premier", "category": "phone", "model": "Tecno", "price": 380, "image": "tecno_c30.jpg" },
+    { "id": 43, "name": "MSI Stealth 16 Studio", "category": "pc", "model": "MSI", "price": 1850, "image": "msi_stealth.jpg" },
+    { "id": 44, "name": "Asus VivoBook 16X", "category": "pc", "model": "ASUS", "price": 699, "image": "vivobook_16.jpg" },
+    { "id": 45, "name": "Dell Alienware AW3423DW", "category": "monitor", "model": "Dell", "price": 1100, "image": "alienware.jpg" },
+    { "id": 46, "name": "iPhone 11 (Refurbished)", "category": "phone", "model": "iPhone", "price": 280, "image": "iphone_11.jpg" },
+    { "id": 47, "name": "Acer Swift Go 14", "category": "pc", "model": "Acer", "price": 799, "image": "swift_go.jpg" },
+    { "id": 48, "name": "LG Gram 17", "category": "pc", "model": "LG", "price": 1350, "image": "lg_gram.jpg" },
+    { "id": 49, "name": "Philips 241V8 Monitor", "category": "monitor", "model": "Philips", "price": 115, "image": "philips_24.jpg" },
+    { "id": 50, "name": "ZTE Nubia Neo 2", "category": "phone", "model": "ZTE", "price": 210, "image": "nubia_neo2.jpg" }
+  ]
+    
+
+}

@@ -1,0 +1,354 @@
+{
+    "computers":[
+        {
+            "id": 1,
+            "name": "Titan GT77",
+            "model": "msi",
+            "price": 3999,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4OGPz?ver=3b5b&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 2,
+            "name": "Zephyrus G14",
+            "model": "rog",
+            "price": 1649,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-zephyrus-g14-2024/og-image.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Gaming F15",
+            "model": "tuf",
+            "price": 999,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-f15-2023/og-image.jpg"
+        },
+        {
+            "id": 4,
+            "name": "MacBook Pro 14 M3",
+            "model": "macbook",
+            "price": 1999,
+            "image": "https://www.apple.com/v/macbook-pro/aj/images/meta/macbook-pro-og__e6e6a1s3g282.png?202410291244"
+        },
+        {
+            "id": 5,
+            "name": "Legion Pro 7i",
+            "model": "lenovo",
+            "price": 2299,
+            "image": "https://www.lenovo.com/medias/lenovo-laptop-legion-pro-7i-gen-8-16-intel-hero.png?context=bWFzdGVyfHJvb3R8MzExMTU1fGltYWdlL3BuZ3xoMjUvaDU0LzE2OTExODMyNTQ5OTE4LnBuZ3xhMDhkOTI4YzA2NWUwYTcyZjY1MGFiMjljOTUxNDk1OTM5ZjU3Y2Y5NGRjOGM3YzlmMzFlNzNmNWU0Mzk4ODFl"
+        },
+        {
+            "id": 6,
+            "name": "m18 R2 Gaming",
+            "model": "alainware",
+            "price": 2899,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/210-BFWM_1.jpg"
+        },
+        {
+            "id": 7,
+            "name": "Raider GE78",
+            "model": "msi",
+            "price": 3299,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4OR2R?ver=8e84&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 8,
+            "name": "Strix SCAR 18",
+            "model": "rog",
+            "price": 3499,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-strix-scar-18-2024/og-image.jpg"
+        },
+        {
+            "id": 9,
+            "name": "Gaming A16",
+            "model": "tuf",
+            "price": 1099,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-a16-advantage-edition-2023/og-image.jpg"
+        },
+        {
+            "id": 10,
+            "name": "MacBook Air 13 M2",
+            "model": "macbook",
+            "price": 999,
+            "image": "https://www.apple.com/v/macbook-air/o/images/meta/macbook-air-og__f2h2r9s3g282.png?202410291244"
+        },
+        {
+            "id": 11,
+            "name": "ThinkPad X1 Carbon",
+            "model": "lenovo",
+            "price": 1450,
+            "image": "https://www.lenovo.com/medias/lenovo-laptop-thinkpad-x1-carbon-gen-11-hero.png?context=bWFzdGVyfHJvb3R8MjUxNTA1fGltYWdlL3BuZ3xoMzYvaDcwLzE2NDY1NzA0Nzg0OTI2LnBuZ3wwNTk1ZjY5OGEwMzY2YTFiYTlkNWMxZjFjZWRjNGZmNjg5MGVlZjgzNjQ4MjcyMzcwY2RjZjRkYjM5MzI5MmE4"
+        },
+        {
+            "id": 12,
+            "name": "x16 R2",
+            "model": "alainware",
+            "price": 2099,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/210-BFWL_1.jpg"
+        },
+        {
+            "id": 13,
+            "name": "Cyborg 15",
+            "model": "msi",
+            "price": 849,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4O9S9?ver=5b1d&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 14,
+            "name": "Flow X16",
+            "model": "rog",
+            "price": 2499,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-flow-x16-2023/og-image.jpg"
+        },
+        {
+            "id": 15,
+            "name": "Gaming F17",
+            "model": "tuf",
+            "price": 1149,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-f17-2023/og-image.jpg"
+        },
+        {
+            "id": 16,
+            "name": "MacBook Pro 16 M3 Max",
+            "model": "macbook",
+            "price": 3499,
+            "image": "https://www.apple.com/v/macbook-pro/aj/images/meta/macbook-pro-og__e6e6a1s3g282.png?202410291244"
+        },
+        {
+            "id": 17,
+            "name": "Yoga Slim 7",
+            "model": "lenovo",
+            "price": 1199,
+            "image": "https://www.lenovo.com/medias/lenovo-laptop-yoga-slim-7i-gen-8-14-hero.png?context=bWFzdGVyfHJvb3R8Mjk0NjgyfGltYWdlL3BuZ3xoMDUvaDlkLzE2NjQwMzY5ODE3NjMwLnBuZ3xmYTk5OWZjYThhMzY2Njk4NGZiNGYwMzE3NjVmNzFjYzRlNGZiNzhhZjUyZDA2NTljNmU5OGZlZjNlZDJiNmEx"
+        },
+        {
+            "id": 18,
+            "name": "Aurora R16 Desktop",
+            "model": "alainware",
+            "price": 1899,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/450-ALZJ_1.jpg"
+        },
+        {
+            "id": 19,
+            "name": "Pulse 17",
+            "model": "msi",
+            "price": 1299,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4O9SB?ver=6b1e&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 20,
+            "name": "Strix G16",
+            "model": "rog",
+            "price": 1399,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-strix-g16-2024/og-image.jpg"
+        },
+        {
+            "id": 21,
+            "name": "Gaming A15",
+            "model": "tuf",
+            "price": 899,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-a15-2023/og-image.jpg"
+        },
+        {
+            "id": 22,
+            "name": "MacBook Air 15 M3",
+            "model": "macbook",
+            "price": 1299,
+            "image": "https://www.apple.com/v/macbook-air/o/images/meta/macbook-air-og__f2h2r9s3g282.png?202410291244"
+        },
+        {
+            "id": 23,
+            "name": "IdeaPad Gaming 3",
+            "model": "lenovo",
+            "price": 749,
+            "image": "https://www.lenovo.com/medias/lenovo-laptop-ideapad-gaming-3-gen-7-15-amd-hero.png?context=bWFzdGVyfHJvb3R8MjkyNDExfGltYWdlL3BuZ3xoYzAvaGRmLzE0Mzg5NzIzMTQ2MjcwLnBuZ3xiNTZmNTc5MzZmMTY0ZGNjZjMzYWM5ZmZkOWViOGZmMTNjZmRiNzA4NDZlNDQyOWE4MTk3NWNlMzYyNTc5YTIy"
+        },
+        {
+            "id": 24,
+            "name": "m16 R2 Stealth",
+            "model": "alainware",
+            "price": 1749,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/210-BFWK_1.jpg"
+        },
+        {
+            "id": 25,
+            "name": "Katana 15",
+            "model": "msi",
+            "price": 999,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4O9SD?ver=1b1f&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 26,
+            "name": "Zephyrus M16",
+            "model": "rog",
+            "price": 1899,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-zephyrus-m16-2023/og-image.jpg"
+        },
+        {
+            "id": 27,
+            "name": "Gaming VG27A",
+            "model": "tuf",
+            "price": 299,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-vg27aql1a/og-image.jpg"
+        },
+        {
+            "id": 28,
+            "name": "MacBook Pro 14 M3 Pro",
+            "model": "macbook",
+            "price": 2399,
+            "image": "https://www.apple.com/v/macbook-pro/aj/images/meta/macbook-pro-og__e6e6a1s3g282.png?202410291244"
+        },
+        {
+            "id": 29,
+            "name": "Legion Slim 5",
+            "model": "lenovo",
+            "price": 1349,
+            "image": "https://www.lenovo.com/medias/lenovo-laptop-legion-slim-5-gen-8-16-amd-hero.png?context=bWFzdGVyfHJvb3R8Mjk0MDE4fGltYWdlL3BuZ3xoZGMvaDNiLzE2OTExODMxNTY2ODc4LnBuZ3xhZDljZTk1NWI3MGM0OGMwOWYwNjZmYmM2ZWM0YTIxYWE4ZjRiZDIyNmNmMWRlNGFlNWFjYTc3ZDYxNDAxZjUy"
+        },
+        {
+            "id": 30,
+            "name": "x14 R2 Ultra",
+            "model": "alainware",
+            "price": 1599,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/210-BFWJ_1.jpg"
+        },
+        {
+            "id": 31,
+            "name": "Stealth 16 Studio",
+            "model": "msi",
+            "price": 1999,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4O9SG?ver=4b1c&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 32,
+            "name": "Strix G18",
+            "model": "rog",
+            "price": 2299,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-strix-g18-2024/og-image.jpg"
+        },
+        {
+            "id": 33,
+            "name": "Gaming Z790 Motherboard",
+            "model": "tuf",
+            "price": 249,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-z790-plus-wifi/og-image.jpg"
+        },
+        {
+            "id": 34,
+            "name": "MacBook Air 13 M3",
+            "model": "macbook",
+            "price": 1099,
+            "image": "https://www.apple.com/v/macbook-air/o/images/meta/macbook-air-og__f2h2r9s3g282.png?202410291244"
+        },
+        {
+            "id": 35,
+            "name": "ThinkPad P1 Gen 6",
+            "model": "lenovo",
+            "price": 2100,
+            "image": "https://www.lenovo.com/medias/lenovo-laptop-thinkpad-p1-gen-6-hero.png?context=bWFzdGVyfHJvb3R8Mjk0ODEyfGltYWdlL3BuZ3xoNmYvaDM5LzE2NjQwMzY5MTYyMjcwLnBuZ3xmYTk5OWZjYThhMzY2Njk4NGZiNGYwMzE3NjVmNzFjYzRlNGZiNzhhZjUyZDA2NTljNmU5OGZlZjNlZDJiNmEx"
+        },
+        {
+            "id": 36,
+            "name": "m18 R1 AMD Edition",
+            "model": "alainware",
+            "price": 2599,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/210-BFWF_1.jpg"
+        },
+        {
+            "id": 37,
+            "name": "Vector GP68",
+            "model": "msi",
+            "price": 1799,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4O9SI?ver=7b1f&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 38,
+            "name": "Zephyrus G16",
+            "model": "rog",
+            "price": 1999,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-zephyrus-g16-2024/og-image.jpg"
+        },
+        {
+            "id": 39,
+            "name": "Gaming Radeon RX 7800",
+            "model": "tuf",
+            "price": 549,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-rx7800xt-o16g-gaming/og-image.jpg"
+        },
+        {
+            "id": 40,
+            "name": "MacBook Pro 16 M3 Pro",
+            "model": "macbook",
+            "price": 2899,
+            "image": "https://www.apple.com/v/macbook-pro/aj/images/meta/macbook-pro-og__e6e6a1s3g282.png?202410291244"
+        },
+        {
+            "id": 41,
+            "name": "Legion Tower 7i",
+            "model": "lenovo",
+            "price": 1950,
+            "image": "https://www.lenovo.com/medias/lenovo-desktop-legion-tower-7i-gen-8-hero.png?context=bWFzdGVyfHJvb3R8Mjk0MDE4fGltYWdlL3BuZ3xoZGMvaDNiLzE2OTExODMxNTY2ODc4LnBuZ3xhZDljZTk1NWI3MGM0OGMwOWYwNjZmYmM2ZWM0YTIxYWE4ZjRiZDIyNmNmMWRlNGFlNWFjYTc3ZDYxNDAxZjUy"
+        },
+        {
+            "id": 42,
+            "name": "AW3423DW Monitor",
+            "model": "alainware",
+            "price": 1199,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/210-BFRN_1.jpg"
+        },
+        {
+            "id": 43,
+            "name": "Sword 15",
+            "model": "msi",
+            "price": 899,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4O9SL?ver=1b1f&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 44,
+            "name": "Flow Z13 Tablet",
+            "model": "rog",
+            "price": 1749,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-flow-z13-2023/og-image.jpg"
+        },
+        {
+            "id": 45,
+            "name": "Gaming Case GT502",
+            "model": "tuf",
+            "price": 169,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/tuf-gaming/products/tuf-gaming-gt502/og-image.jpg"
+        },
+        {
+            "id": 46,
+            "name": "MacBook Air 15 M2",
+            "model": "macbook",
+            "price": 1199,
+            "image": "https://www.apple.com/v/macbook-air/o/images/meta/macbook-air-og__f2h2r9s3g282.png?202410291244"
+        },
+        {
+            "id": 47,
+            "name": "Yoga Book 9i",
+            "model": "lenovo",
+            "price": 1999,
+            "image": "https://www.lenovo.com/medias/lenovo-laptop-yoga-book-9i-gen-8-13-hero.png?context=bWFzdGVyfHJvb3R8Mjk0NjgyfGltYWdlL3BuZ3xoMDUvaDlkLzE2NjQwMzY5ODE3NjMwLnBuZ3xmYTk5OWZjYThhMzY2Njk4NGZiNGYwMzE3NjVmNzFjYzRlNGZiNzhhZjUyZDA2NTljNmU5OGZlZjNlZDJiNmEx"
+        },
+        {
+            "id": 48,
+            "name": "m16 R1 Intel",
+            "model": "alainware",
+            "price": 1849,
+            "image": "https://snpi.dell.com/snp/images/products/mlt/large/210-BFWG_1.jpg"
+        },
+        {
+            "id": 49,
+            "name": "Modern 14",
+            "model": "msi",
+            "price": 599,
+            "image": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageMW/RE4O9SN?ver=4b1c&w=380&h=214&q=80&m=6&r=3&b=%23FFFFFFFF"
+        },
+        {
+            "id": 50,
+            "name": "Strix Scar 16",
+            "model": "rog",
+            "price": 2899,
+            "image": "https://dlcdnweb02.asus.com/1000/content/global/images/rog/products/rog-strix-scar-16-2024/og-image.jpg"
+        }
+        ]
+}
